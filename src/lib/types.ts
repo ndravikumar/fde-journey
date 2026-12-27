@@ -7,6 +7,13 @@ export type RoadmapSubtopic = {
   description?: string;
   mode?: string;
   diagnostic?: boolean;
+  resources?: RoadmapResource[];
+};
+
+export type RoadmapResource = {
+  type?: string;
+  title: string;
+  url: string;
 };
 
 export type RoadmapTopic = {
@@ -19,6 +26,8 @@ export type RoadmapTopic = {
   skills?: string[];
   prerequisites?: string[];
   subtopics: RoadmapSubtopic[];
+  parallelTrack?: boolean;
+  publicArtifact?: string;
 };
 
 export type RoadmapPhase = {
@@ -40,7 +49,20 @@ export type Roadmap = {
   audience: string;
   skills: string[];
   phases: RoadmapPhase[];
-  milestones: { id: string; title: string; trigger: string }[];
+  milestones: RoadmapMilestone[];
+  designPrinciples?: string[];
+  sourceReferences?: { id: string; name: string; url: string; role?: string }[];
+  progressModel?: {
+    levels: { id: ProgressLevel; label: string; percent: number }[];
+    completionRule?: string;
+    timeTracking?: string;
+  };
+};
+
+export type RoadmapMilestone = {
+  id: string;
+  title: string;
+  trigger: string;
 };
 
 export type ProgressEntry = {

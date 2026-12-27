@@ -5,14 +5,15 @@ import { Ionicons } from '@expo/vector-icons';
 import { Card } from '../../src/components/Card';
 import { ProgressBar } from '../../src/components/ProgressBar';
 import { Screen } from '../../src/components/Screen';
-import { allSubtopics, roadmap } from '../../src/data';
+import { getRoadmapById, getRoadmapSubtopics } from '../../src/data';
 import { colors } from '../../src/lib/theme';
 import { formatHours, getSubtopicPercent } from '../../src/lib/progress';
 import { useAppStore } from '../../src/store/useAppStore';
 
 export default function DailyScreen() {
   const state = useAppStore();
-  const items = useMemo(() => allSubtopics.filter(({ topic, subtopic }) => getSubtopicPercent(state, subtopic.id, topic.id) < 100).slice(0, 5), [state]);
+  const activeRoadmap = getRoadmapById(state.activeRoadmapId);
+  const items = useMemo(() => getRoadmapSubtopics(activeRoadmap).filter(({ topic, subtopic }) => getSubtopicPercent(state, subtopic.id, topic.id) < 100).slice(0, 5), [state, activeRoadmap]);
   const target = state.dailyMinutes;
   const suggested = items.reduce((sum, x) => sum + Math.round(x.subtopic.estimatedHours * 60), 0);
   const planMinutes = Math.min(target, Math.max(45, suggested));
@@ -22,7 +23,7 @@ export default function DailyScreen() {
       <View style={styles.headerRow}><View><Text style={styles.title}>Today</Text><Text style={styles.subtitle}>{new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'short', day: 'numeric' })}</Text></View><View style={styles.target}><Ionicons name="time-outline" size={15} color={colors.cyan} /><Text style={styles.targetText}>{target}m target</Text></View></View>
       <Card style={styles.summary}>
         <View><Text style={styles.label}>Planned focus</Text><Text style={styles.big}>{Math.round(planMinutes / 60 * 10) / 10}h</Text></View>
-        <View style={styles.summarySide}><Text style={styles.label}>6 days / week</Text><ProgressBar value={Math.min(100, Math.round((planMinutes / target) * 100))} /></View>
+        <View style={styles.summarySide}><Text style={styles.label}>{activeRoadmap.recommendedWeeklyDays} days / week</Text><ProgressBar value={Math.min(100, Math.round((planMinutes / target) * 100))} /></View>
       </Card>
 
       <Text style={styles.section}>Today's tasks</Text>

@@ -1,0 +1,3675 @@
+{
+  "schemaVersion": "2.0.0",
+  "roadmap": {
+    "id": "sr-fe-fs-ai-2026",
+    "title": "Senior Frontend / Full-Stack + Applied AI",
+    "subtitle": "Fastest peaceful path to 30+ LPA (Product Cos & GCCs)",
+    "version": "2026.12",
+    "estimatedTotalHours": 211.0,
+    "recommendedDailyMinutes": 90,
+    "recommendedWeeklyDays": 5,
+    "audience": "Experienced React/TypeScript frontend engineers (6+ yrs) targeting 30+ LPA Senior Frontend / Full-Stack roles with strong work-life balance.",
+    "designPrinciples": [
+      "Leverage existing 6+ year React/TS/Next.js strengths instead of starting from scratch.",
+      "Prioritize DSA and System Design first\u2014these are the biggest 30+ LPA interview gates.",
+      "Add practical Backend (Node/Python, SQL, Auth) and Applied AI (RAG, Tool Calling, MCP, Evals) as differentiators.",
+      "Keep a sustainable 90 min/day, 5 days/week pace so evenings and weekends stay free for family and trips.",
+      "Skip FDE-heavy ops/travel topics (Linux internals, Terraform, Kubernetes) unless a target role asks for them."
+    ],
+    "sourceReferences": [
+      {
+        "id": "roadmap-fde",
+        "name": "roadmap.sh FDE Roadmap",
+        "url": "https://roadmap.sh/forward-deployed-engineer",
+        "role": "Primary structural backbone"
+      },
+      {
+        "id": "roadmap-frontend",
+        "name": "roadmap.sh Frontend Roadmap",
+        "url": "https://roadmap.sh/pdfs/roadmaps/frontend.pdf",
+        "role": "Expanded frontend topics"
+      },
+      {
+        "id": "roadmap-backend",
+        "name": "roadmap.sh Backend Roadmap",
+        "url": "https://roadmap.sh/pdfs/roadmaps/backend.pdf",
+        "role": "Expanded backend topics"
+      },
+      {
+        "id": "roadmap-linux",
+        "name": "roadmap.sh Linux Roadmap",
+        "url": "https://roadmap.sh/pdfs/roadmaps/linux.pdf",
+        "role": "Expanded Linux topics"
+      },
+      {
+        "id": "roadmap-dsa",
+        "name": "roadmap.sh DSA Roadmap",
+        "url": "https://roadmap.sh/pdfs/roadmaps/datastructures-and-algorithms.pdf",
+        "role": "Expanded DSA topics"
+      },
+      {
+        "id": "roadmap-sysdesign",
+        "name": "roadmap.sh System Design Roadmap",
+        "url": "https://roadmap.sh/pdfs/roadmaps/system-design.pdf",
+        "role": "Expanded system design topics"
+      },
+      {
+        "id": "roadmap-ai",
+        "name": "roadmap.sh AI Engineer Roadmap",
+        "url": "https://roadmap.sh/pdfs/roadmaps/ai-engineer.pdf",
+        "role": "Expanded AI engineering topics"
+      },
+      {
+        "id": "openai-fde",
+        "name": "OpenAI Forward Deployed Engineering",
+        "url": "https://openai.com/business/forward-deployed-engineering/",
+        "role": "Current FDE delivery lifecycle and production expectations"
+      },
+      {
+        "id": "openai-fde-role",
+        "name": "OpenAI FDE role example",
+        "url": "https://openai.com/careers/forward-deployed-engineer-%28fde%29-seattle/",
+        "role": "Discovery, scoping, design, build, rollout, eval-driven feedback"
+      },
+      {
+        "id": "anthropic-fde",
+        "name": "Anthropic - Forward Deployed Engineer posting",
+        "url": "https://www.anthropic.com/careers/jobs/4985877008",
+        "role": "Prompt engineering, agents, sub-agents, MCP, evals"
+      },
+      {
+        "id": "palantir-fdse",
+        "name": "Palantir - Forward Deployed Software Engineer posting",
+        "url": "https://jobs.lever.co/palantir/e82b696e-a085-4bbf-8bcb-6d2c4f8cf2f7",
+        "role": "AWS & production deployment stack"
+      },
+      {
+        "id": "datacamp-fde",
+        "name": "DataCamp - What Is a Forward Deployed Engineer?",
+        "url": "https://www.datacamp.com/blog/what-is-forward-deployed-engineer",
+        "role": "Systems integration, OAuth/OIDC, stakeholder communication"
+      },
+      {
+        "id": "techtarget-fde",
+        "name": "TechTarget - Forward-deployed model",
+        "url": "https://www.techtarget.com/searchapparchitecture/tip/When-should-you-adopt-the-forward-deployed-model",
+        "role": "Discovery and requirements elicitation"
+      },
+      {
+        "id": "pvm-sr-fde",
+        "name": "PVM - Sr. Forward Deployed Software Engineer",
+        "url": "https://www.ziprecruiter.com/co/PVM/Jobs/3",
+        "role": "Technical documentation and operational runbooks"
+      },
+      {
+        "id": "moj-fde",
+        "name": "UK Ministry of Justice - FDE I",
+        "url": "https://jobs.justice.gov.uk/careers/JobDetail/18737-Forward-Deployed-Engineer-I-Justice-AI-Unit/18737",
+        "role": "Scenario-based engineering interviews"
+      }
+    ],
+    "progressModel": {
+      "levels": [
+        {
+          "id": "not_started",
+          "label": "Not started",
+          "percent": 0
+        },
+        {
+          "id": "learning",
+          "label": "Learning",
+          "percent": 25
+        },
+        {
+          "id": "practicing",
+          "label": "Practicing",
+          "percent": 50
+        },
+        {
+          "id": "building",
+          "label": "Building",
+          "percent": 75
+        },
+        {
+          "id": "mastered",
+          "label": "Mastered",
+          "percent": 100
+        }
+      ],
+      "completionRule": "A topic reaches 100% when its subtopics are complete and the learner has completed the associated practice/project gate and publicArtifact where one exists.",
+      "timeTracking": "Track planned minutes, actual minutes and variance per topic/subtopic."
+    },
+    "skills": [
+      "javascript",
+      "typescript",
+      "react",
+      "nextjs",
+      "frontend_architecture",
+      "testing",
+      "performance",
+      "security",
+      "debugging",
+      "dsa",
+      "system_design",
+      "interviews",
+      "backend",
+      "node",
+      "python",
+      "api_design",
+      "sql",
+      "postgresql",
+      "caching",
+      "prompting",
+      "llm_integration",
+      "rag",
+      "tool_use",
+      "mcp",
+      "evals",
+      "portfolio",
+      "career",
+      "readiness"
+    ],
+    "phases": [
+      {
+        "id": "frontend-senior",
+        "title": "Senior Frontend Mastery (Diagnostics & Depth)",
+        "estimatedHours": 18.0,
+        "parallelTrack": false,
+        "purpose": "Sharpen your 6+ year React/TS/Next.js moat to pass SDE-3 / Staff-track frontend interviews without re-learning basics.",
+        "topics": [
+          {
+            "id": "javascript-typescript",
+            "title": "JavaScript & TypeScript Depth",
+            "estimatedHours": 5.0,
+            "mode": "diagnostic",
+            "priority": "core",
+            "skills": [
+              "javascript",
+              "typescript"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-frontend",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "execution",
+                "title": "Execution model and event loop",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "JavaScript.info \u2014 Modern JS Tutorial",
+                    "url": "https://javascript.info/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "TypeScript Handbook (Official)",
+                    "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+                  }
+                ]
+              },
+              {
+                "id": "async",
+                "title": "Promises, async/await and concurrency",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "JavaScript.info \u2014 Modern JS Tutorial",
+                    "url": "https://javascript.info/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "TypeScript Handbook (Official)",
+                    "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+                  }
+                ]
+              },
+              {
+                "id": "modules",
+                "title": "Modules, bundling and package boundaries",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "JavaScript.info \u2014 Modern JS Tutorial",
+                    "url": "https://javascript.info/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "TypeScript Handbook (Official)",
+                    "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+                  }
+                ]
+              },
+              {
+                "id": "errors",
+                "title": "Error handling and resilience",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "JavaScript.info \u2014 Modern JS Tutorial",
+                    "url": "https://javascript.info/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "TypeScript Handbook (Official)",
+                    "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+                  }
+                ]
+              },
+              {
+                "id": "types",
+                "title": "TypeScript types, generics and narrowing",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "JavaScript.info \u2014 Modern JS Tutorial",
+                    "url": "https://javascript.info/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "TypeScript Handbook (Official)",
+                    "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+                  }
+                ]
+              },
+              {
+                "id": "runtime",
+                "title": "Memory, closures and garbage collection",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "JavaScript.info \u2014 Modern JS Tutorial",
+                    "url": "https://javascript.info/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "TypeScript Handbook (Official)",
+                    "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+                  }
+                ]
+              },
+              {
+                "id": "debug",
+                "title": "Profiling and debugging JavaScript",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "JavaScript.info \u2014 Modern JS Tutorial",
+                    "url": "https://javascript.info/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "TypeScript Handbook (Official)",
+                    "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "react",
+            "title": "React & Application Architecture",
+            "estimatedHours": 4.0,
+            "mode": "diagnostic",
+            "priority": "core",
+            "skills": [
+              "react",
+              "frontend_architecture"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-frontend",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "components",
+                "title": "Component architecture",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "React Official Docs \u2014 Learn React",
+                    "url": "https://react.dev/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Patterns.dev \u2014 Modern React Patterns",
+                    "url": "https://www.patterns.dev/react"
+                  }
+                ]
+              },
+              {
+                "id": "state",
+                "title": "Local/global/server state",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "React Official Docs \u2014 Learn React",
+                    "url": "https://react.dev/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Patterns.dev \u2014 Modern React Patterns",
+                    "url": "https://www.patterns.dev/react"
+                  }
+                ]
+              },
+              {
+                "id": "data-fetching",
+                "title": "Data fetching and cache strategy",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "React Official Docs \u2014 Learn React",
+                    "url": "https://react.dev/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Patterns.dev \u2014 Modern React Patterns",
+                    "url": "https://www.patterns.dev/react"
+                  }
+                ]
+              },
+              {
+                "id": "forms",
+                "title": "Form architecture and validation",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "React Official Docs \u2014 Learn React",
+                    "url": "https://react.dev/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Patterns.dev \u2014 Modern React Patterns",
+                    "url": "https://www.patterns.dev/react"
+                  }
+                ]
+              },
+              {
+                "id": "routing",
+                "title": "Routing and application boundaries",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "React Official Docs \u2014 Learn React",
+                    "url": "https://react.dev/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Patterns.dev \u2014 Modern React Patterns",
+                    "url": "https://www.patterns.dev/react"
+                  }
+                ]
+              },
+              {
+                "id": "patterns",
+                "title": "Reusable application patterns",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "React Official Docs \u2014 Learn React",
+                    "url": "https://react.dev/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Patterns.dev \u2014 Modern React Patterns",
+                    "url": "https://www.patterns.dev/react"
+                  }
+                ]
+              },
+              {
+                "id": "error-boundaries",
+                "title": "Error boundaries and failure UX",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "React Official Docs \u2014 Learn React",
+                    "url": "https://react.dev/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Patterns.dev \u2014 Modern React Patterns",
+                    "url": "https://www.patterns.dev/react"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "nextjs-ssr",
+            "title": "Next.js / SSR & Full-Stack Frontend",
+            "estimatedHours": 3.0,
+            "mode": "diagnostic",
+            "priority": "core",
+            "skills": [
+              "nextjs",
+              "fullstack"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-frontend",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "ssr",
+                "title": "SSR, SSG and rendering strategies",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Next.js Official Learn Course",
+                    "url": "https://nextjs.org/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Next.js App Router Docs",
+                    "url": "https://nextjs.org/docs/app"
+                  }
+                ]
+              },
+              {
+                "id": "routing",
+                "title": "App routing and server/client boundaries",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Next.js Official Learn Course",
+                    "url": "https://nextjs.org/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Next.js App Router Docs",
+                    "url": "https://nextjs.org/docs/app"
+                  }
+                ]
+              },
+              {
+                "id": "server-functions",
+                "title": "Server functions/actions",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Next.js Official Learn Course",
+                    "url": "https://nextjs.org/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Next.js App Router Docs",
+                    "url": "https://nextjs.org/docs/app"
+                  }
+                ]
+              },
+              {
+                "id": "caching",
+                "title": "Route/data caching",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Next.js Official Learn Course",
+                    "url": "https://nextjs.org/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Next.js App Router Docs",
+                    "url": "https://nextjs.org/docs/app"
+                  }
+                ]
+              },
+              {
+                "id": "deployment",
+                "title": "Production deployment model",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Next.js Official Learn Course",
+                    "url": "https://nextjs.org/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Next.js App Router Docs",
+                    "url": "https://nextjs.org/docs/app"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "frontend-quality",
+            "title": "Testing, Performance & Security",
+            "estimatedHours": 4.0,
+            "mode": "diagnostic",
+            "priority": "core",
+            "skills": [
+              "testing",
+              "performance",
+              "security"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-frontend",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "unit",
+                "title": "Unit and component testing",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "web.dev \u2014 Learn Performance (Core Web Vitals)",
+                    "url": "https://web.dev/learn/performance"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Playwright Official Docs",
+                    "url": "https://playwright.dev/docs/intro"
+                  }
+                ]
+              },
+              {
+                "id": "e2e",
+                "title": "End-to-end testing",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "web.dev \u2014 Learn Performance (Core Web Vitals)",
+                    "url": "https://web.dev/learn/performance"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Playwright Official Docs",
+                    "url": "https://playwright.dev/docs/intro"
+                  }
+                ]
+              },
+              {
+                "id": "perf",
+                "title": "Core Web Vitals and profiling",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "web.dev \u2014 Learn Performance (Core Web Vitals)",
+                    "url": "https://web.dev/learn/performance"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Playwright Official Docs",
+                    "url": "https://playwright.dev/docs/intro"
+                  }
+                ]
+              },
+              {
+                "id": "bundle",
+                "title": "Bundle and network optimization",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "web.dev \u2014 Learn Performance (Core Web Vitals)",
+                    "url": "https://web.dev/learn/performance"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Playwright Official Docs",
+                    "url": "https://playwright.dev/docs/intro"
+                  }
+                ]
+              },
+              {
+                "id": "security",
+                "title": "XSS, CSRF and CSP",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "web.dev \u2014 Learn Performance (Core Web Vitals)",
+                    "url": "https://web.dev/learn/performance"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Playwright Official Docs",
+                    "url": "https://playwright.dev/docs/intro"
+                  }
+                ]
+              },
+              {
+                "id": "dependencies",
+                "title": "Dependency and supply-chain hygiene",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "web.dev \u2014 Learn Performance (Core Web Vitals)",
+                    "url": "https://web.dev/learn/performance"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Playwright Official Docs",
+                    "url": "https://playwright.dev/docs/intro"
+                  }
+                ]
+              },
+              {
+                "id": "observability",
+                "title": "Frontend logging and error monitoring",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "web.dev \u2014 Learn Performance (Core Web Vitals)",
+                    "url": "https://web.dev/learn/performance"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Playwright Official Docs",
+                    "url": "https://playwright.dev/docs/intro"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "frontend-debugging",
+            "title": "Frontend Debugging & Incident Handling",
+            "estimatedHours": 2.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "debugging",
+              "incident_response"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-frontend",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "network-debug",
+                "title": "Network inspection",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Chrome DevTools Official Docs",
+                    "url": "https://developer.chrome.com/docs/devtools"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Debugging live web apps",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              },
+              {
+                "id": "runtime-debug",
+                "title": "Runtime debugging",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Chrome DevTools Official Docs",
+                    "url": "https://developer.chrome.com/docs/devtools"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Debugging live web apps",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              },
+              {
+                "id": "production",
+                "title": "Production incident triage",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Chrome DevTools Official Docs",
+                    "url": "https://developer.chrome.com/docs/devtools"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Debugging live web apps",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              },
+              {
+                "id": "reproduction",
+                "title": "Minimal reproduction strategy",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Chrome DevTools Official Docs",
+                    "url": "https://developer.chrome.com/docs/devtools"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Debugging live web apps",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "progress": {
+          "percent": 0,
+          "completedTopics": []
+        }
+      },
+      {
+        "id": "dsa-system-design",
+        "title": "DSA & System Design (Interview Gates)",
+        "estimatedHours": 77.0,
+        "parallelTrack": false,
+        "purpose": "Clear the primary screening gates for 30+ LPA product companies and GCCs in Hyderabad.",
+        "topics": [
+          {
+            "id": "arrays-strings",
+            "title": "Arrays, Strings & Hashing",
+            "estimatedHours": 7.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "dsa"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-dsa",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "arrays-strings-core",
+                "title": "Arrays, Strings & Hashing \u2014 Core Concepts",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 \u2014 Arrays & Hashing",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Tech Interview Handbook \u2014 Array",
+                    "url": "https://www.techinterviewhandbook.org/algorithms/array/"
+                  }
+                ]
+              },
+              {
+                "id": "arrays-strings-patterns",
+                "title": "Arrays, Strings & Hashing \u2014 Patterns & Trade-offs",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 \u2014 Arrays & Hashing",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Tech Interview Handbook \u2014 Array",
+                    "url": "https://www.techinterviewhandbook.org/algorithms/array/"
+                  }
+                ]
+              },
+              {
+                "id": "arrays-strings-practice",
+                "title": "Arrays, Strings & Hashing \u2014 Hands-on Practice",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 \u2014 Arrays & Hashing",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Tech Interview Handbook \u2014 Array",
+                    "url": "https://www.techinterviewhandbook.org/algorithms/array/"
+                  }
+                ]
+              },
+              {
+                "id": "arrays-strings-review",
+                "title": "Arrays, Strings & Hashing \u2014 Review & Verification",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 \u2014 Arrays & Hashing",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Tech Interview Handbook \u2014 Array",
+                    "url": "https://www.techinterviewhandbook.org/algorithms/array/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "linked-stacks-queues",
+            "title": "Linked Lists, Stacks & Queues",
+            "estimatedHours": 5.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "dsa"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-dsa",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "linked-stacks-queues-core",
+                "title": "Linked Lists, Stacks & Queues \u2014 Core Concepts",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Stack & Linked List",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 Linked List, Stack, Queue",
+                    "url": "https://visualgo.net/en"
+                  }
+                ]
+              },
+              {
+                "id": "linked-stacks-queues-patterns",
+                "title": "Linked Lists, Stacks & Queues \u2014 Patterns & Trade-offs",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Stack & Linked List",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 Linked List, Stack, Queue",
+                    "url": "https://visualgo.net/en"
+                  }
+                ]
+              },
+              {
+                "id": "linked-stacks-queues-practice",
+                "title": "Linked Lists, Stacks & Queues \u2014 Hands-on Practice",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Stack & Linked List",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 Linked List, Stack, Queue",
+                    "url": "https://visualgo.net/en"
+                  }
+                ]
+              },
+              {
+                "id": "linked-stacks-queues-review",
+                "title": "Linked Lists, Stacks & Queues \u2014 Review & Verification",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Stack & Linked List",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 Linked List, Stack, Queue",
+                    "url": "https://visualgo.net/en"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "trees",
+            "title": "Trees & Heaps",
+            "estimatedHours": 7.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "dsa",
+              "databases"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-dsa",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "trees-core",
+                "title": "Trees & Heaps \u2014 Core Concepts",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Trees & Tries",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 BST & Heap Visualizer",
+                    "url": "https://visualgo.net/en/bst"
+                  }
+                ]
+              },
+              {
+                "id": "trees-patterns",
+                "title": "Trees & Heaps \u2014 Patterns & Trade-offs",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Trees & Tries",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 BST & Heap Visualizer",
+                    "url": "https://visualgo.net/en/bst"
+                  }
+                ]
+              },
+              {
+                "id": "trees-practice",
+                "title": "Trees & Heaps \u2014 Hands-on Practice",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Trees & Tries",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 BST & Heap Visualizer",
+                    "url": "https://visualgo.net/en/bst"
+                  }
+                ]
+              },
+              {
+                "id": "trees-review",
+                "title": "Trees & Heaps \u2014 Review & Verification",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Trees & Tries",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 BST & Heap Visualizer",
+                    "url": "https://visualgo.net/en/bst"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "graphs",
+            "title": "Graphs",
+            "estimatedHours": 8.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "dsa"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-dsa",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "graphs-core",
+                "title": "Graphs \u2014 Core Concepts",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "CP-Algorithms \u2014 Graph Theory",
+                    "url": "https://cp-algorithms.com/graph/breadth-first-search.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Graphs",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              },
+              {
+                "id": "graphs-patterns",
+                "title": "Graphs \u2014 Patterns & Trade-offs",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "CP-Algorithms \u2014 Graph Theory",
+                    "url": "https://cp-algorithms.com/graph/breadth-first-search.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Graphs",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              },
+              {
+                "id": "graphs-practice",
+                "title": "Graphs \u2014 Hands-on Practice",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "CP-Algorithms \u2014 Graph Theory",
+                    "url": "https://cp-algorithms.com/graph/breadth-first-search.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Graphs",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              },
+              {
+                "id": "graphs-review",
+                "title": "Graphs \u2014 Review & Verification",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "CP-Algorithms \u2014 Graph Theory",
+                    "url": "https://cp-algorithms.com/graph/breadth-first-search.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Graphs",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sorting-searching",
+            "title": "Sorting & Searching",
+            "estimatedHours": 5.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "dsa"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-dsa",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "sorting-searching-core",
+                "title": "Sorting & Searching \u2014 Core Concepts",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 Sorting Visualizer",
+                    "url": "https://visualgo.net/en/sorting"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Binary Search",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              },
+              {
+                "id": "sorting-searching-patterns",
+                "title": "Sorting & Searching \u2014 Patterns & Trade-offs",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 Sorting Visualizer",
+                    "url": "https://visualgo.net/en/sorting"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Binary Search",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              },
+              {
+                "id": "sorting-searching-practice",
+                "title": "Sorting & Searching \u2014 Hands-on Practice",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 Sorting Visualizer",
+                    "url": "https://visualgo.net/en/sorting"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Binary Search",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              },
+              {
+                "id": "sorting-searching-review",
+                "title": "Sorting & Searching \u2014 Review & Verification",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "VisuAlgo \u2014 Sorting Visualizer",
+                    "url": "https://visualgo.net/en/sorting"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Binary Search",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "greedy-dp",
+            "title": "Greedy & Dynamic Programming",
+            "estimatedHours": 8.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "dsa"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-dsa",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "greedy-dp-core",
+                "title": "Greedy & Dynamic Programming \u2014 Core Concepts",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Dynamic Programming",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "CP-Algorithms \u2014 Intro to DP",
+                    "url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html"
+                  }
+                ]
+              },
+              {
+                "id": "greedy-dp-patterns",
+                "title": "Greedy & Dynamic Programming \u2014 Patterns & Trade-offs",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Dynamic Programming",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "CP-Algorithms \u2014 Intro to DP",
+                    "url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html"
+                  }
+                ]
+              },
+              {
+                "id": "greedy-dp-practice",
+                "title": "Greedy & Dynamic Programming \u2014 Hands-on Practice",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Dynamic Programming",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "CP-Algorithms \u2014 Intro to DP",
+                    "url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html"
+                  }
+                ]
+              },
+              {
+                "id": "greedy-dp-review",
+                "title": "Greedy & Dynamic Programming \u2014 Review & Verification",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode \u2014 Dynamic Programming",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "CP-Algorithms \u2014 Intro to DP",
+                    "url": "https://cp-algorithms.com/dynamic_programming/intro-to-dp.html"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "problem-patterns",
+            "title": "Interview Problem-Solving Patterns",
+            "estimatedHours": 7.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "dsa",
+              "communication"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-dsa",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "problem-patterns-core",
+                "title": "Interview Problem-Solving Patterns \u2014 Core Concepts",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Tech Interview Handbook \u2014 Grinding LeetCode",
+                    "url": "https://www.techinterviewhandbook.org/grind75/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 Roadmap",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              },
+              {
+                "id": "problem-patterns-patterns",
+                "title": "Interview Problem-Solving Patterns \u2014 Patterns & Trade-offs",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Tech Interview Handbook \u2014 Grinding LeetCode",
+                    "url": "https://www.techinterviewhandbook.org/grind75/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 Roadmap",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              },
+              {
+                "id": "problem-patterns-practice",
+                "title": "Interview Problem-Solving Patterns \u2014 Hands-on Practice",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Tech Interview Handbook \u2014 Grinding LeetCode",
+                    "url": "https://www.techinterviewhandbook.org/grind75/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 Roadmap",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              },
+              {
+                "id": "problem-patterns-review",
+                "title": "Interview Problem-Solving Patterns \u2014 Review & Verification",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Tech Interview Handbook \u2014 Grinding LeetCode",
+                    "url": "https://www.techinterviewhandbook.org/grind75/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 Roadmap",
+                    "url": "https://neetcode.io/roadmap"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "system-design-foundation",
+            "title": "System Design Foundations",
+            "estimatedHours": 6.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "system_design"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-sysdesign",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "system-design-foundation-core",
+                "title": "System Design Foundations \u2014 Core Concepts",
+                "estimatedHours": 1.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer (GitHub)",
+                    "url": "https://github.com/donnemartin/system-design-primer"
+                  },
+                  {
+                    "type": "roadmap",
+                    "title": "roadmap.sh \u2014 System Design",
+                    "url": "https://roadmap.sh/system-design"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-foundation-patterns",
+                "title": "System Design Foundations \u2014 Patterns & Trade-offs",
+                "estimatedHours": 1.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer (GitHub)",
+                    "url": "https://github.com/donnemartin/system-design-primer"
+                  },
+                  {
+                    "type": "roadmap",
+                    "title": "roadmap.sh \u2014 System Design",
+                    "url": "https://roadmap.sh/system-design"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-foundation-practice",
+                "title": "System Design Foundations \u2014 Hands-on Practice",
+                "estimatedHours": 1.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer (GitHub)",
+                    "url": "https://github.com/donnemartin/system-design-primer"
+                  },
+                  {
+                    "type": "roadmap",
+                    "title": "roadmap.sh \u2014 System Design",
+                    "url": "https://roadmap.sh/system-design"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-foundation-review",
+                "title": "System Design Foundations \u2014 Review & Verification",
+                "estimatedHours": 1.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer (GitHub)",
+                    "url": "https://github.com/donnemartin/system-design-primer"
+                  },
+                  {
+                    "type": "roadmap",
+                    "title": "roadmap.sh \u2014 System Design",
+                    "url": "https://roadmap.sh/system-design"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "system-design-building-blocks",
+            "title": "System Design Building Blocks",
+            "estimatedHours": 12.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "system_design"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-sysdesign",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "system-design-building-blocks-core",
+                "title": "System Design Building Blocks \u2014 Core Concepts",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer \u2014 Scaling",
+                    "url": "https://github.com/donnemartin/system-design-primer#system-design-topics-start-here"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design in a Hurry",
+                    "url": "https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-building-blocks-patterns",
+                "title": "System Design Building Blocks \u2014 Patterns & Trade-offs",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer \u2014 Scaling",
+                    "url": "https://github.com/donnemartin/system-design-primer#system-design-topics-start-here"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design in a Hurry",
+                    "url": "https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-building-blocks-practice",
+                "title": "System Design Building Blocks \u2014 Hands-on Practice",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer \u2014 Scaling",
+                    "url": "https://github.com/donnemartin/system-design-primer#system-design-topics-start-here"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design in a Hurry",
+                    "url": "https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-building-blocks-review",
+                "title": "System Design Building Blocks \u2014 Review & Verification",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer \u2014 Scaling",
+                    "url": "https://github.com/donnemartin/system-design-primer#system-design-topics-start-here"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design in a Hurry",
+                    "url": "https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "system-design-case-studies",
+            "title": "End-to-End System Design Cases",
+            "estimatedHours": 12.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "system_design",
+              "fde_case"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-sysdesign",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "system-design-case-studies-core",
+                "title": "End-to-End System Design Cases \u2014 Core Concepts",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design Breakdowns",
+                    "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "ByteByteGo \u2014 System Design Newsletter",
+                    "url": "https://blog.bytebytego.com/"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-case-studies-patterns",
+                "title": "End-to-End System Design Cases \u2014 Patterns & Trade-offs",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design Breakdowns",
+                    "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "ByteByteGo \u2014 System Design Newsletter",
+                    "url": "https://blog.bytebytego.com/"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-case-studies-practice",
+                "title": "End-to-End System Design Cases \u2014 Hands-on Practice",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design Breakdowns",
+                    "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "ByteByteGo \u2014 System Design Newsletter",
+                    "url": "https://blog.bytebytego.com/"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-case-studies-review",
+                "title": "End-to-End System Design Cases \u2014 Review & Verification",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design Breakdowns",
+                    "url": "https://www.hellointerview.com/learn/system-design/problem-breakdowns/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "ByteByteGo \u2014 System Design Newsletter",
+                    "url": "https://blog.bytebytego.com/"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "progress": {
+          "percent": 0,
+          "completedTopics": []
+        }
+      },
+      {
+        "id": "fullstack-core",
+        "title": "Practical Full-Stack (APIs, SQL & Auth)",
+        "estimatedHours": 34.0,
+        "parallelTrack": false,
+        "purpose": "Close backend gaps so you can ship end-to-end features independently and qualify for high-paying Full-Stack roles.",
+        "topics": [
+          {
+            "id": "backend-language",
+            "title": "Backend Language & Runtime",
+            "estimatedHours": 4.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "backend",
+              "node",
+              "python"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-backend",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "node",
+                "title": "Node.js runtime and event loop",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Node.js Official Learn Guide",
+                    "url": "https://nodejs.org/en/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Official Tutorial (Python)",
+                    "url": "https://fastapi.tiangolo.com/tutorial/"
+                  }
+                ]
+              },
+              {
+                "id": "python",
+                "title": "Python fundamentals for backend/AI work",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Node.js Official Learn Guide",
+                    "url": "https://nodejs.org/en/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Official Tutorial (Python)",
+                    "url": "https://fastapi.tiangolo.com/tutorial/"
+                  }
+                ]
+              },
+              {
+                "id": "cli",
+                "title": "CLI scripting and automation",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Node.js Official Learn Guide",
+                    "url": "https://nodejs.org/en/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Official Tutorial (Python)",
+                    "url": "https://fastapi.tiangolo.com/tutorial/"
+                  }
+                ]
+              },
+              {
+                "id": "packages",
+                "title": "Dependency and environment management",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Node.js Official Learn Guide",
+                    "url": "https://nodejs.org/en/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Official Tutorial (Python)",
+                    "url": "https://fastapi.tiangolo.com/tutorial/"
+                  }
+                ]
+              },
+              {
+                "id": "errors",
+                "title": "Exceptions, logging and graceful failures",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Node.js Official Learn Guide",
+                    "url": "https://nodejs.org/en/learn"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Official Tutorial (Python)",
+                    "url": "https://fastapi.tiangolo.com/tutorial/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "http-api",
+            "title": "HTTP, API Design & Contracts",
+            "estimatedHours": 5.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "api_design"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-backend",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "http",
+                "title": "HTTP request/response model",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "MDN \u2014 HTTP Overview",
+                    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Swagger \u2014 OpenAPI 3.0 Guide",
+                    "url": "https://swagger.io/docs/specification/v3_0/about/"
+                  }
+                ]
+              },
+              {
+                "id": "rest",
+                "title": "REST resource design",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "MDN \u2014 HTTP Overview",
+                    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Swagger \u2014 OpenAPI 3.0 Guide",
+                    "url": "https://swagger.io/docs/specification/v3_0/about/"
+                  }
+                ]
+              },
+              {
+                "id": "status",
+                "title": "Status codes and error contracts",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "MDN \u2014 HTTP Overview",
+                    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Swagger \u2014 OpenAPI 3.0 Guide",
+                    "url": "https://swagger.io/docs/specification/v3_0/about/"
+                  }
+                ]
+              },
+              {
+                "id": "openapi",
+                "title": "OpenAPI specifications",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "MDN \u2014 HTTP Overview",
+                    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Swagger \u2014 OpenAPI 3.0 Guide",
+                    "url": "https://swagger.io/docs/specification/v3_0/about/"
+                  }
+                ]
+              },
+              {
+                "id": "versioning",
+                "title": "API versioning",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "MDN \u2014 HTTP Overview",
+                    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Swagger \u2014 OpenAPI 3.0 Guide",
+                    "url": "https://swagger.io/docs/specification/v3_0/about/"
+                  }
+                ]
+              },
+              {
+                "id": "pagination",
+                "title": "Pagination, filtering and sorting",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "MDN \u2014 HTTP Overview",
+                    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Swagger \u2014 OpenAPI 3.0 Guide",
+                    "url": "https://swagger.io/docs/specification/v3_0/about/"
+                  }
+                ]
+              },
+              {
+                "id": "idempotency",
+                "title": "Idempotency and retries",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "MDN \u2014 HTTP Overview",
+                    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Swagger \u2014 OpenAPI 3.0 Guide",
+                    "url": "https://swagger.io/docs/specification/v3_0/about/"
+                  }
+                ]
+              },
+              {
+                "id": "grpc",
+                "title": "gRPC concepts",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "MDN \u2014 HTTP Overview",
+                    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Swagger \u2014 OpenAPI 3.0 Guide",
+                    "url": "https://swagger.io/docs/specification/v3_0/about/"
+                  }
+                ]
+              },
+              {
+                "id": "graphql",
+                "title": "GraphQL concepts and trade-offs",
+                "estimatedHours": 0.25,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "MDN \u2014 HTTP Overview",
+                    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Swagger \u2014 OpenAPI 3.0 Guide",
+                    "url": "https://swagger.io/docs/specification/v3_0/about/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "auth-security",
+            "title": "Authentication, Authorization & Web Security",
+            "estimatedHours": 5.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "security",
+              "identity"
+            ],
+            "prerequisites": [],
+            "source": "datacamp-fde",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "sessions",
+                "title": "Session-based authentication",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "OWASP Top 10 & API Security",
+                    "url": "https://owasp.org/www-project-top-ten/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenID Connect (OIDC) Intro",
+                    "url": "https://openid.net/developers/how-connect-works/"
+                  }
+                ]
+              },
+              {
+                "id": "jwt",
+                "title": "JWT and token authentication",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "OWASP Top 10 & API Security",
+                    "url": "https://owasp.org/www-project-top-ten/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenID Connect (OIDC) Intro",
+                    "url": "https://openid.net/developers/how-connect-works/"
+                  }
+                ]
+              },
+              {
+                "id": "oauth",
+                "title": "OAuth 2.0",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "OWASP Top 10 & API Security",
+                    "url": "https://owasp.org/www-project-top-ten/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenID Connect (OIDC) Intro",
+                    "url": "https://openid.net/developers/how-connect-works/"
+                  }
+                ]
+              },
+              {
+                "id": "oidc",
+                "title": "OpenID Connect",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "OWASP Top 10 & API Security",
+                    "url": "https://owasp.org/www-project-top-ten/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenID Connect (OIDC) Intro",
+                    "url": "https://openid.net/developers/how-connect-works/"
+                  }
+                ]
+              },
+              {
+                "id": "rbac",
+                "title": "RBAC and permissions",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "OWASP Top 10 & API Security",
+                    "url": "https://owasp.org/www-project-top-ten/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenID Connect (OIDC) Intro",
+                    "url": "https://openid.net/developers/how-connect-works/"
+                  }
+                ]
+              },
+              {
+                "id": "secrets",
+                "title": "Secrets and credential management",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "OWASP Top 10 & API Security",
+                    "url": "https://owasp.org/www-project-top-ten/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenID Connect (OIDC) Intro",
+                    "url": "https://openid.net/developers/how-connect-works/"
+                  }
+                ]
+              },
+              {
+                "id": "owasp",
+                "title": "OWASP web/API risks",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "OWASP Top 10 & API Security",
+                    "url": "https://owasp.org/www-project-top-ten/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenID Connect (OIDC) Intro",
+                    "url": "https://openid.net/developers/how-connect-works/"
+                  }
+                ]
+              },
+              {
+                "id": "threat-model",
+                "title": "Basic threat modeling",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "OWASP Top 10 & API Security",
+                    "url": "https://owasp.org/www-project-top-ten/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenID Connect (OIDC) Intro",
+                    "url": "https://openid.net/developers/how-connect-works/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sql-postgres",
+            "title": "SQL & PostgreSQL",
+            "estimatedHours": 7.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "sql",
+              "postgresql",
+              "data"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-backend",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "relational",
+                "title": "Relational modeling",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "PostgreSQL Official Tutorial",
+                    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Use The Index, Luke (SQL Indexing)",
+                    "url": "https://use-the-index-luke.com/"
+                  }
+                ]
+              },
+              {
+                "id": "queries",
+                "title": "SELECT, JOIN, GROUP BY and aggregates",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "PostgreSQL Official Tutorial",
+                    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Use The Index, Luke (SQL Indexing)",
+                    "url": "https://use-the-index-luke.com/"
+                  }
+                ]
+              },
+              {
+                "id": "indexes",
+                "title": "Indexes and query planning",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "PostgreSQL Official Tutorial",
+                    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Use The Index, Luke (SQL Indexing)",
+                    "url": "https://use-the-index-luke.com/"
+                  }
+                ]
+              },
+              {
+                "id": "transactions",
+                "title": "Transactions and isolation",
+                "estimatedHours": 0.75,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "PostgreSQL Official Tutorial",
+                    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Use The Index, Luke (SQL Indexing)",
+                    "url": "https://use-the-index-luke.com/"
+                  }
+                ]
+              },
+              {
+                "id": "acid",
+                "title": "ACID properties",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "PostgreSQL Official Tutorial",
+                    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Use The Index, Luke (SQL Indexing)",
+                    "url": "https://use-the-index-luke.com/"
+                  }
+                ]
+              },
+              {
+                "id": "normalization",
+                "title": "Normalization and denormalization",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "PostgreSQL Official Tutorial",
+                    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Use The Index, Luke (SQL Indexing)",
+                    "url": "https://use-the-index-luke.com/"
+                  }
+                ]
+              },
+              {
+                "id": "constraints",
+                "title": "Constraints and data integrity",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "PostgreSQL Official Tutorial",
+                    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Use The Index, Luke (SQL Indexing)",
+                    "url": "https://use-the-index-luke.com/"
+                  }
+                ]
+              },
+              {
+                "id": "migrations",
+                "title": "Schema migrations",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "PostgreSQL Official Tutorial",
+                    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Use The Index, Luke (SQL Indexing)",
+                    "url": "https://use-the-index-luke.com/"
+                  }
+                ]
+              },
+              {
+                "id": "nplus1",
+                "title": "N+1 query problem",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "PostgreSQL Official Tutorial",
+                    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Use The Index, Luke (SQL Indexing)",
+                    "url": "https://use-the-index-luke.com/"
+                  }
+                ]
+              },
+              {
+                "id": "performance",
+                "title": "Profiling slow queries",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "PostgreSQL Official Tutorial",
+                    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Use The Index, Luke (SQL Indexing)",
+                    "url": "https://use-the-index-luke.com/"
+                  }
+                ]
+              },
+              {
+                "id": "replication",
+                "title": "Read replicas and replication concepts",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "PostgreSQL Official Tutorial",
+                    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Use The Index, Luke (SQL Indexing)",
+                    "url": "https://use-the-index-luke.com/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "caching",
+            "title": "Caching & Performance",
+            "estimatedHours": 3.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "caching",
+              "performance"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-backend",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "redis",
+                "title": "Redis fundamentals",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Redis University / Docs",
+                    "url": "https://redis.io/docs/latest/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "AWS \u2014 Caching Best Practices",
+                    "url": "https://aws.amazon.com/caching/best-practices/"
+                  }
+                ]
+              },
+              {
+                "id": "cache-aside",
+                "title": "Cache-aside pattern",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Redis University / Docs",
+                    "url": "https://redis.io/docs/latest/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "AWS \u2014 Caching Best Practices",
+                    "url": "https://aws.amazon.com/caching/best-practices/"
+                  }
+                ]
+              },
+              {
+                "id": "write",
+                "title": "Write-through and write-behind",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Redis University / Docs",
+                    "url": "https://redis.io/docs/latest/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "AWS \u2014 Caching Best Practices",
+                    "url": "https://aws.amazon.com/caching/best-practices/"
+                  }
+                ]
+              },
+              {
+                "id": "invalidation",
+                "title": "Cache invalidation",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Redis University / Docs",
+                    "url": "https://redis.io/docs/latest/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "AWS \u2014 Caching Best Practices",
+                    "url": "https://aws.amazon.com/caching/best-practices/"
+                  }
+                ]
+              },
+              {
+                "id": "ttl",
+                "title": "TTL and freshness",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Redis University / Docs",
+                    "url": "https://redis.io/docs/latest/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "AWS \u2014 Caching Best Practices",
+                    "url": "https://aws.amazon.com/caching/best-practices/"
+                  }
+                ]
+              },
+              {
+                "id": "cdn",
+                "title": "CDN caching",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Redis University / Docs",
+                    "url": "https://redis.io/docs/latest/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "AWS \u2014 Caching Best Practices",
+                    "url": "https://aws.amazon.com/caching/best-practices/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "backend-capstone",
+            "title": "Customer-Style Backend Service",
+            "estimatedHours": 10.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "backend",
+              "api_design",
+              "production"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-backend",
+            "publicArtifact": "Write-up: from CSV script / raw prototype to production REST API with Postgres, auth, background jobs, and design decisions.",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "api",
+                "title": "Build a production-style REST API",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Full Stack Template",
+                    "url": "https://github.com/fastapi/full-stack-fastapi-template"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Building APIs",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              },
+              {
+                "id": "db",
+                "title": "Use PostgreSQL with migrations",
+                "estimatedHours": 1.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Full Stack Template",
+                    "url": "https://github.com/fastapi/full-stack-fastapi-template"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Building APIs",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              },
+              {
+                "id": "auth",
+                "title": "Add auth and permissions",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Full Stack Template",
+                    "url": "https://github.com/fastapi/full-stack-fastapi-template"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Building APIs",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              },
+              {
+                "id": "async",
+                "title": "Add background jobs",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Full Stack Template",
+                    "url": "https://github.com/fastapi/full-stack-fastapi-template"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Building APIs",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              },
+              {
+                "id": "cache",
+                "title": "Add caching",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Full Stack Template",
+                    "url": "https://github.com/fastapi/full-stack-fastapi-template"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Building APIs",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              },
+              {
+                "id": "tests",
+                "title": "Add test suite",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Full Stack Template",
+                    "url": "https://github.com/fastapi/full-stack-fastapi-template"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Building APIs",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              },
+              {
+                "id": "observability",
+                "title": "Add logs/metrics/health checks",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Full Stack Template",
+                    "url": "https://github.com/fastapi/full-stack-fastapi-template"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Building APIs",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              },
+              {
+                "id": "deploy",
+                "title": "Deploy with environment configuration",
+                "estimatedHours": 1.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "FastAPI Full Stack Template",
+                    "url": "https://github.com/fastapi/full-stack-fastapi-template"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "Claude Code Docs \u2014 Building APIs",
+                    "url": "https://code.claude.com/docs/en/overview"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "progress": {
+          "percent": 0,
+          "completedTopics": []
+        }
+      },
+      {
+        "id": "applied-ai-diff",
+        "title": "Applied AI Differentiator (For Frontend/Full-Stack)",
+        "estimatedHours": 46.0,
+        "parallelTrack": false,
+        "purpose": "Stand out in 2026 interviews as a Senior Engineer who can ship streaming AI UIs, RAG, and tool-using features.",
+        "topics": [
+          {
+            "id": "prompt-engineering",
+            "title": "Prompt Engineering",
+            "estimatedHours": 6.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "prompting"
+            ],
+            "prerequisites": [],
+            "source": "anthropic-fde",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "prompt-engineering-core",
+                "title": "Prompt Engineering \u2014 Core Concepts",
+                "estimatedHours": 1.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Prompt Engineering Interactive Guide",
+                    "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Prompt Engineering Guide",
+                    "url": "https://platform.openai.com/docs/guides/prompt-engineering"
+                  }
+                ]
+              },
+              {
+                "id": "prompt-engineering-patterns",
+                "title": "Prompt Engineering \u2014 Patterns & Trade-offs",
+                "estimatedHours": 1.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Prompt Engineering Interactive Guide",
+                    "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Prompt Engineering Guide",
+                    "url": "https://platform.openai.com/docs/guides/prompt-engineering"
+                  }
+                ]
+              },
+              {
+                "id": "prompt-engineering-practice",
+                "title": "Prompt Engineering \u2014 Hands-on Practice",
+                "estimatedHours": 1.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Prompt Engineering Interactive Guide",
+                    "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Prompt Engineering Guide",
+                    "url": "https://platform.openai.com/docs/guides/prompt-engineering"
+                  }
+                ]
+              },
+              {
+                "id": "prompt-engineering-review",
+                "title": "Prompt Engineering \u2014 Review & Verification",
+                "estimatedHours": 1.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Prompt Engineering Interactive Guide",
+                    "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Prompt Engineering Guide",
+                    "url": "https://platform.openai.com/docs/guides/prompt-engineering"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "model-apis",
+            "title": "Model APIs & Application Integration",
+            "estimatedHours": 5.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "llm_integration",
+              "reliability"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-ai",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "model-apis-core",
+                "title": "Model APIs & Application Integration \u2014 Core Concepts",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Messages API & Streaming",
+                    "url": "https://docs.anthropic.com/en/api/messages"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Structured Outputs Guide",
+                    "url": "https://platform.openai.com/docs/guides/structured-outputs"
+                  }
+                ]
+              },
+              {
+                "id": "model-apis-patterns",
+                "title": "Model APIs & Application Integration \u2014 Patterns & Trade-offs",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Messages API & Streaming",
+                    "url": "https://docs.anthropic.com/en/api/messages"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Structured Outputs Guide",
+                    "url": "https://platform.openai.com/docs/guides/structured-outputs"
+                  }
+                ]
+              },
+              {
+                "id": "model-apis-practice",
+                "title": "Model APIs & Application Integration \u2014 Hands-on Practice",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Messages API & Streaming",
+                    "url": "https://docs.anthropic.com/en/api/messages"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Structured Outputs Guide",
+                    "url": "https://platform.openai.com/docs/guides/structured-outputs"
+                  }
+                ]
+              },
+              {
+                "id": "model-apis-review",
+                "title": "Model APIs & Application Integration \u2014 Review & Verification",
+                "estimatedHours": 1.25,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Messages API & Streaming",
+                    "url": "https://docs.anthropic.com/en/api/messages"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Structured Outputs Guide",
+                    "url": "https://platform.openai.com/docs/guides/structured-outputs"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "rag",
+            "title": "RAG Architecture",
+            "estimatedHours": 10.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "rag",
+              "retrieval"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-ai",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "rag-core",
+                "title": "RAG Architecture \u2014 Core Concepts",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Contextual Retrieval Cookbook",
+                    "url": "https://www.anthropic.com/news/contextual-retrieval"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "LlamaIndex \u2014 RAG Concepts Guide",
+                    "url": "https://docs.llamaindex.ai/en/stable/understanding/"
+                  }
+                ]
+              },
+              {
+                "id": "rag-patterns",
+                "title": "RAG Architecture \u2014 Patterns & Trade-offs",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Contextual Retrieval Cookbook",
+                    "url": "https://www.anthropic.com/news/contextual-retrieval"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "LlamaIndex \u2014 RAG Concepts Guide",
+                    "url": "https://docs.llamaindex.ai/en/stable/understanding/"
+                  }
+                ]
+              },
+              {
+                "id": "rag-practice",
+                "title": "RAG Architecture \u2014 Hands-on Practice",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Contextual Retrieval Cookbook",
+                    "url": "https://www.anthropic.com/news/contextual-retrieval"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "LlamaIndex \u2014 RAG Concepts Guide",
+                    "url": "https://docs.llamaindex.ai/en/stable/understanding/"
+                  }
+                ]
+              },
+              {
+                "id": "rag-review",
+                "title": "RAG Architecture \u2014 Review & Verification",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Contextual Retrieval Cookbook",
+                    "url": "https://www.anthropic.com/news/contextual-retrieval"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "LlamaIndex \u2014 RAG Concepts Guide",
+                    "url": "https://docs.llamaindex.ai/en/stable/understanding/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tool-calling",
+            "title": "Tool Calling & Function Integration",
+            "estimatedHours": 7.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "agents",
+              "tool_use",
+              "security"
+            ],
+            "prerequisites": [],
+            "source": "anthropic-fde",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "tool-calling-core",
+                "title": "Tool Calling & Function Integration \u2014 Core Concepts",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Tool Use (Function Calling) Docs",
+                    "url": "https://docs.anthropic.com/en/docs/build-with-claude/tool-use"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Function Calling Guide",
+                    "url": "https://platform.openai.com/docs/guides/function-calling"
+                  }
+                ]
+              },
+              {
+                "id": "tool-calling-patterns",
+                "title": "Tool Calling & Function Integration \u2014 Patterns & Trade-offs",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Tool Use (Function Calling) Docs",
+                    "url": "https://docs.anthropic.com/en/docs/build-with-claude/tool-use"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Function Calling Guide",
+                    "url": "https://platform.openai.com/docs/guides/function-calling"
+                  }
+                ]
+              },
+              {
+                "id": "tool-calling-practice",
+                "title": "Tool Calling & Function Integration \u2014 Hands-on Practice",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Tool Use (Function Calling) Docs",
+                    "url": "https://docs.anthropic.com/en/docs/build-with-claude/tool-use"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Function Calling Guide",
+                    "url": "https://platform.openai.com/docs/guides/function-calling"
+                  }
+                ]
+              },
+              {
+                "id": "tool-calling-review",
+                "title": "Tool Calling & Function Integration \u2014 Review & Verification",
+                "estimatedHours": 1.75,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Tool Use (Function Calling) Docs",
+                    "url": "https://docs.anthropic.com/en/docs/build-with-claude/tool-use"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Function Calling Guide",
+                    "url": "https://platform.openai.com/docs/guides/function-calling"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mcp",
+            "title": "Model Context Protocol (MCP)",
+            "estimatedHours": 8.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "mcp",
+              "agents"
+            ],
+            "prerequisites": [],
+            "source": "anthropic-fde",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "mcp-core",
+                "title": "Model Context Protocol (MCP) \u2014 Core Concepts",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Model Context Protocol (MCP) Official Docs",
+                    "url": "https://modelcontextprotocol.io/introduction"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "MCP Quickstart \u2014 Build a Server",
+                    "url": "https://modelcontextprotocol.io/quickstart/server"
+                  }
+                ]
+              },
+              {
+                "id": "mcp-patterns",
+                "title": "Model Context Protocol (MCP) \u2014 Patterns & Trade-offs",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Model Context Protocol (MCP) Official Docs",
+                    "url": "https://modelcontextprotocol.io/introduction"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "MCP Quickstart \u2014 Build a Server",
+                    "url": "https://modelcontextprotocol.io/quickstart/server"
+                  }
+                ]
+              },
+              {
+                "id": "mcp-practice",
+                "title": "Model Context Protocol (MCP) \u2014 Hands-on Practice",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Model Context Protocol (MCP) Official Docs",
+                    "url": "https://modelcontextprotocol.io/introduction"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "MCP Quickstart \u2014 Build a Server",
+                    "url": "https://modelcontextprotocol.io/quickstart/server"
+                  }
+                ]
+              },
+              {
+                "id": "mcp-review",
+                "title": "Model Context Protocol (MCP) \u2014 Review & Verification",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Model Context Protocol (MCP) Official Docs",
+                    "url": "https://modelcontextprotocol.io/introduction"
+                  },
+                  {
+                    "type": "claude",
+                    "title": "MCP Quickstart \u2014 Build a Server",
+                    "url": "https://modelcontextprotocol.io/quickstart/server"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "evals",
+            "title": "LLM Evals & Quality Engineering",
+            "estimatedHours": 10.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "evals",
+              "quality"
+            ],
+            "prerequisites": [],
+            "source": "anthropic-fde",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "evals-core",
+                "title": "LLM Evals & Quality Engineering \u2014 Core Concepts",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Develop Tests & Evals",
+                    "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/develop-tests"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Evaluation Best Practices",
+                    "url": "https://platform.openai.com/docs/guides/evals"
+                  }
+                ]
+              },
+              {
+                "id": "evals-patterns",
+                "title": "LLM Evals & Quality Engineering \u2014 Patterns & Trade-offs",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Develop Tests & Evals",
+                    "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/develop-tests"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Evaluation Best Practices",
+                    "url": "https://platform.openai.com/docs/guides/evals"
+                  }
+                ]
+              },
+              {
+                "id": "evals-practice",
+                "title": "LLM Evals & Quality Engineering \u2014 Hands-on Practice",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Develop Tests & Evals",
+                    "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/develop-tests"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Evaluation Best Practices",
+                    "url": "https://platform.openai.com/docs/guides/evals"
+                  }
+                ]
+              },
+              {
+                "id": "evals-review",
+                "title": "LLM Evals & Quality Engineering \u2014 Review & Verification",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Develop Tests & Evals",
+                    "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/develop-tests"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "OpenAI \u2014 Evaluation Best Practices",
+                    "url": "https://platform.openai.com/docs/guides/evals"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "progress": {
+          "percent": 0,
+          "completedTopics": []
+        }
+      },
+      {
+        "id": "interview-portfolio",
+        "title": "Portfolio, Resume & Interview Readiness",
+        "estimatedHours": 36.0,
+        "parallelTrack": true,
+        "purpose": "Package 2 strong deployed full-stack/AI projects with crisp write-ups and run targeted mock interviews.",
+        "topics": [
+          {
+            "id": "project-1",
+            "title": "Project: Enterprise Knowledge Assistant",
+            "estimatedHours": 12.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "rag",
+              "fde_delivery",
+              "portfolio"
+            ],
+            "prerequisites": [],
+            "source": "anthropic-fde",
+            "publicArtifact": "Case study: RAG architecture, permissions, eval suite results, and ROI readout.",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "project-1-core",
+                "title": "Project: Enterprise Knowledge Assistant \u2014 Core Concepts",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Contextual Retrieval Guide",
+                    "url": "https://www.anthropic.com/news/contextual-retrieval"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "pgvector + FastAPI RAG Pattern",
+                    "url": "https://github.com/pgvector/pgvector"
+                  }
+                ]
+              },
+              {
+                "id": "project-1-patterns",
+                "title": "Project: Enterprise Knowledge Assistant \u2014 Patterns & Trade-offs",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Contextual Retrieval Guide",
+                    "url": "https://www.anthropic.com/news/contextual-retrieval"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "pgvector + FastAPI RAG Pattern",
+                    "url": "https://github.com/pgvector/pgvector"
+                  }
+                ]
+              },
+              {
+                "id": "project-1-practice",
+                "title": "Project: Enterprise Knowledge Assistant \u2014 Hands-on Practice",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Contextual Retrieval Guide",
+                    "url": "https://www.anthropic.com/news/contextual-retrieval"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "pgvector + FastAPI RAG Pattern",
+                    "url": "https://github.com/pgvector/pgvector"
+                  }
+                ]
+              },
+              {
+                "id": "project-1-review",
+                "title": "Project: Enterprise Knowledge Assistant \u2014 Review & Verification",
+                "estimatedHours": 3.0,
+                "resources": [
+                  {
+                    "type": "claude",
+                    "title": "Anthropic \u2014 Contextual Retrieval Guide",
+                    "url": "https://www.anthropic.com/news/contextual-retrieval"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "pgvector + FastAPI RAG Pattern",
+                    "url": "https://github.com/pgvector/pgvector"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "dsa-interview",
+            "title": "FDE Coding Interview Practice",
+            "estimatedHours": 10.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "dsa",
+              "interviews"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-dsa",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "dsa-interview-core",
+                "title": "FDE Coding Interview Practice \u2014 Core Concepts",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 \u2014 Timed Practice",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Grind 75 \u2014 Customizable Study Plan",
+                    "url": "https://www.techinterviewhandbook.org/grind75/"
+                  }
+                ]
+              },
+              {
+                "id": "dsa-interview-patterns",
+                "title": "FDE Coding Interview Practice \u2014 Patterns & Trade-offs",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 \u2014 Timed Practice",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Grind 75 \u2014 Customizable Study Plan",
+                    "url": "https://www.techinterviewhandbook.org/grind75/"
+                  }
+                ]
+              },
+              {
+                "id": "dsa-interview-practice",
+                "title": "FDE Coding Interview Practice \u2014 Hands-on Practice",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 \u2014 Timed Practice",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Grind 75 \u2014 Customizable Study Plan",
+                    "url": "https://www.techinterviewhandbook.org/grind75/"
+                  }
+                ]
+              },
+              {
+                "id": "dsa-interview-review",
+                "title": "FDE Coding Interview Practice \u2014 Review & Verification",
+                "estimatedHours": 2.5,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "NeetCode 150 \u2014 Timed Practice",
+                    "url": "https://neetcode.io/roadmap"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Grind 75 \u2014 Customizable Study Plan",
+                    "url": "https://www.techinterviewhandbook.org/grind75/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "system-design-interview",
+            "title": "System Design Interview Practice",
+            "estimatedHours": 8.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "system_design",
+              "interviews"
+            ],
+            "prerequisites": [],
+            "source": "roadmap-sysdesign",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "system-design-interview-core",
+                "title": "System Design Interview Practice \u2014 Core Concepts",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design Practice",
+                    "url": "https://www.hellointerview.com/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer",
+                    "url": "https://github.com/donnemartin/system-design-primer"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-interview-patterns",
+                "title": "System Design Interview Practice \u2014 Patterns & Trade-offs",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design Practice",
+                    "url": "https://www.hellointerview.com/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer",
+                    "url": "https://github.com/donnemartin/system-design-primer"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-interview-practice",
+                "title": "System Design Interview Practice \u2014 Hands-on Practice",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design Practice",
+                    "url": "https://www.hellointerview.com/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer",
+                    "url": "https://github.com/donnemartin/system-design-primer"
+                  }
+                ]
+              },
+              {
+                "id": "system-design-interview-review",
+                "title": "System Design Interview Practice \u2014 Review & Verification",
+                "estimatedHours": 2.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "Hello Interview \u2014 System Design Practice",
+                    "url": "https://www.hellointerview.com/"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "System Design Primer",
+                    "url": "https://github.com/donnemartin/system-design-primer"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "portfolio",
+            "title": "FDE Portfolio & Resume Evidence",
+            "estimatedHours": 4.0,
+            "mode": "learn",
+            "priority": "core",
+            "skills": [
+              "portfolio",
+              "career"
+            ],
+            "prerequisites": [],
+            "source": "datacamp-fde",
+            "publicArtifact": "Journey recap post linking the portfolio site, GitHub repos, and 3 case studies.",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "portfolio-core",
+                "title": "FDE Portfolio & Resume Evidence \u2014 Core Concepts",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "GitHub Profile README Guide",
+                    "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Google Tech Writing \u2014 Case Study Structure",
+                    "url": "https://developers.google.com/tech-writing"
+                  }
+                ]
+              },
+              {
+                "id": "portfolio-patterns",
+                "title": "FDE Portfolio & Resume Evidence \u2014 Patterns & Trade-offs",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "GitHub Profile README Guide",
+                    "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Google Tech Writing \u2014 Case Study Structure",
+                    "url": "https://developers.google.com/tech-writing"
+                  }
+                ]
+              },
+              {
+                "id": "portfolio-practice",
+                "title": "FDE Portfolio & Resume Evidence \u2014 Hands-on Practice",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "GitHub Profile README Guide",
+                    "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Google Tech Writing \u2014 Case Study Structure",
+                    "url": "https://developers.google.com/tech-writing"
+                  }
+                ]
+              },
+              {
+                "id": "portfolio-review",
+                "title": "FDE Portfolio & Resume Evidence \u2014 Review & Verification",
+                "estimatedHours": 1.0,
+                "resources": [
+                  {
+                    "type": "docs",
+                    "title": "GitHub Profile README Guide",
+                    "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme"
+                  },
+                  {
+                    "type": "docs",
+                    "title": "Google Tech Writing \u2014 Case Study Structure",
+                    "url": "https://developers.google.com/tech-writing"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "final-assessment",
+            "title": "FDE Readiness Assessment",
+            "estimatedHours": 2.0,
+            "mode": "diagnostic",
+            "priority": "core",
+            "skills": [
+              "readiness"
+            ],
+            "prerequisites": [],
+            "source": "openai-fde-role",
+            "progress": {
+              "status": "not_started",
+              "percent": 0,
+              "timeSpentMinutes": 0,
+              "completedSubtopics": []
+            },
+            "subtopics": [
+              {
+                "id": "final-assessment-core",
+                "title": "FDE Readiness Assessment \u2014 Core Concepts",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "article",
+                    "title": "OpenAI \u2014 FDE Role Expectations Checklist",
+                    "url": "https://openai.com/careers/forward-deployed-engineer-%28fde%29-seattle/"
+                  },
+                  {
+                    "type": "article",
+                    "title": "Anthropic \u2014 FDE Role Expectations Checklist",
+                    "url": "https://www.anthropic.com/careers/jobs/4985877008"
+                  }
+                ]
+              },
+              {
+                "id": "final-assessment-patterns",
+                "title": "FDE Readiness Assessment \u2014 Patterns & Trade-offs",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "article",
+                    "title": "OpenAI \u2014 FDE Role Expectations Checklist",
+                    "url": "https://openai.com/careers/forward-deployed-engineer-%28fde%29-seattle/"
+                  },
+                  {
+                    "type": "article",
+                    "title": "Anthropic \u2014 FDE Role Expectations Checklist",
+                    "url": "https://www.anthropic.com/careers/jobs/4985877008"
+                  }
+                ]
+              },
+              {
+                "id": "final-assessment-practice",
+                "title": "FDE Readiness Assessment \u2014 Hands-on Practice",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "article",
+                    "title": "OpenAI \u2014 FDE Role Expectations Checklist",
+                    "url": "https://openai.com/careers/forward-deployed-engineer-%28fde%29-seattle/"
+                  },
+                  {
+                    "type": "article",
+                    "title": "Anthropic \u2014 FDE Role Expectations Checklist",
+                    "url": "https://www.anthropic.com/careers/jobs/4985877008"
+                  }
+                ]
+              },
+              {
+                "id": "final-assessment-review",
+                "title": "FDE Readiness Assessment \u2014 Review & Verification",
+                "estimatedHours": 0.5,
+                "resources": [
+                  {
+                    "type": "article",
+                    "title": "OpenAI \u2014 FDE Role Expectations Checklist",
+                    "url": "https://openai.com/careers/forward-deployed-engineer-%28fde%29-seattle/"
+                  },
+                  {
+                    "type": "article",
+                    "title": "Anthropic \u2014 FDE Role Expectations Checklist",
+                    "url": "https://www.anthropic.com/careers/jobs/4985877008"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "progress": {
+          "percent": 0,
+          "completedTopics": []
+        }
+      }
+    ],
+    "milestones": [
+      {
+        "id": "m1",
+        "title": "Frontend Moat Sharpened",
+        "trigger": "frontend-senior >= 80%"
+      },
+      {
+        "id": "m2",
+        "title": "Interview Gates Ready",
+        "trigger": "dsa-system-design >= 75%"
+      },
+      {
+        "id": "m3",
+        "title": "Full-Stack Independent",
+        "trigger": "fullstack-core >= 75%"
+      },
+      {
+        "id": "m4",
+        "title": "Applied AI Differentiator Ready",
+        "trigger": "applied-ai-diff >= 75%"
+      },
+      {
+        "id": "m5",
+        "title": "Ready to Apply (30+ LPA)",
+        "trigger": "dsa-system-design >= 70% and project-1 complete"
+      }
+    ]
+  }
+}

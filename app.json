@@ -6,11 +6,19 @@
     "orientation": "portrait",
     "scheme": "fdejourney",
     "userInterfaceStyle": "dark",
-    "plugins": ["expo-router"],
+    "plugins": [
+      "expo-router"
+    ],
     "android": {
       "package": "com.fdejourney.app",
       "adaptiveIcon": {
         "backgroundColor": "#0B1020"
+      }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d4088e89-53db-4961-b70d-525004a906f3"
       }
     }
   }
